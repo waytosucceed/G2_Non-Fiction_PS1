@@ -1,0 +1,64 @@
+{
+  "heading": "G2_Non-fiction(MCQs)",
+  "topics": [
+    {
+      "heading": "Non-fiction",
+      "questions": [
+ 
+  
+  {
+    "questionNo": 1,
+    "question": "What does the word plenty mean?",
+    "options": [
+      { "text": "A small amount" },
+      { "text": "A large amount; more than enough" },
+      { "text": "Nothing at all" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "What does rumbling describe?",
+    "options": [
+      { "text": "A deep, low, rolling sound" },
+      { "text": "A bright light" },
+      { "text": "A sweet smell" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "What does the word communicate mean?",
+    "options": [
+      { "text": "To hide information" },
+      { "text": "To share or give information" },
+      { "text": "To run quickly" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "What does the phrasal verb “back away” mean?",
+    "options": [
+      { "text": "To move forward quickly" },
+      { "text": "To sit down quietly" },
+      { "text": "To move backwards to create distance" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "What does the phrasal verb “back down” mean?",
+    "options": [
+      { "text": "To stop arguing or admit you were wrong" },
+      { "text": "To climb up a hill" },
+      { "text": "To speak loudly" }
+    ],
+    "answer": 0
+  }
+
+]
+
+    }
+  ]
+}
